@@ -15,3 +15,4 @@ Welcome to the knowledge wiki!
 * The /32 denotes one IP address and the /0 refers to the entire network
 * POSIX-compliant file system
 * Amazon Elastic File System (Amazon EFS) provides simple, scalable, elastic file storage for use with AWS Cloud services and on-premises resources
+* Amazon Simple Notification Service (Amazon SNS) or Amazon Simple Queue Service (Amazon SQS)
